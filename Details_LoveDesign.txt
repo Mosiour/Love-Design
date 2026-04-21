@@ -1,0 +1,12 @@
+Font Family:
+1. segoe UI(Heading body text)
+
+Colors:
+primary color : #7b77c9
+secondary color : #23232e
+body text : #888a8b
+
+images:
+
+full width : 1920px
+container : 340px
